@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirage Roleplay</title>
+  <meta name="claude:search"
+    content="Website for Mirage Roleplay, a FiveM GTA V roleplay server in pre-alpha. Visitors see in-game screenshots and live streamers, read about the city, jobs and features, follow three steps to join through Discord and FiveM, and find the rules and store. Dark night design in the logo purples, wide capital headings, a framed hero photo and an editorial layout with numbered section labels.">
+  <meta name="description"
+    content="Mirage Roleplay is a GTA V roleplay server on FiveM. Semi-serious RP that puts story ahead of realism, with custom jobs and an economy run by players. Hop in the Discord and connect today.">
+  <meta property="og:title" content="Mirage Roleplay">
+  <meta property="og:description"
+    content="Semi-serious RP that puts story ahead of realism. Custom jobs and a player-run economy. Hop in the Discord and connect today.">
+  <meta property="og:image" content="img/hero.jpg">
+  <meta property="og:url" content="https://mirage-roleplay.com">
+  <meta name="theme-color" content="#04040c">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preload" href="fonts/Unbounded-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script is:inline>
+    document.documentElement.classList.add('js')
+  </script>
+</head>
+
+<body>
+  <nav class="top" id="nav" aria-label="Main">
+    <div class="bar">
+      <a class="logo" href="#top">
+        <img src="img/logo.png" alt="">
+        <b>
+          Mirage <span class="t">Roleplay</span>
+        </b>
+        <span class="tag" data-phase-tag>
+          <i></i>
+          <span>Pre-alpha</span>
+        </span>
+      </a>
+      <div class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#join">Join</a>
+        <a href="#rules">Rules</a>
+        <a class="live" href="/streamers">Streamers</a>
+        <a class="store-link" href="https://store.mirage-roleplay.com">Store</a>
+      </div>
+      <div class="nav-r">
+        <a class="icon-btn store store-link" href="https://store.mirage-roleplay.com" aria-label="Store">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0" />
+          </svg>
+        </a>
+        <a class="btn g sm discord-link" href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.6 19.6 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z" />
+          </svg>
+          <span>Join the Discord</span>
+        </a>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"
+          aria-controls="links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero: the photo sits in a rounded frame, like a window onto the city -->
+  <header class="hero" id="top">
+    <div class="frame">
+      <img class="bgimg" src="img/hero.jpg" alt="">
+      <div class="wrap">
+        <div class="notice cut" id="notice">
+          <b class="cut">Pre-alpha</b>
+          <span>Mirage is still early in development. While we build, expect bugs, gaps and some big changes. What
+            you tell us helps shape the city.</span>
+        </div>
+        <h1>Your streets.<br><span class="t">Your story.</span></h1>
+        <div class="hero-foot">
+          <p class="lede">A semi-serious FiveM roleplay server that puts story ahead of realism. Start a business, pin
+            on a badge, take over the streets or simply live your life.</p>
+          <div class="cta">
+            <a class="btn p" href="#join">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Start playing
+            </a>
+            <a class="btn g discord-link" href="#">Join the Discord</a>
+            <a class="btn g" href="#rules">See the rules</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="livebar wrap" id="livebar" hidden>
+      <div class="lbl">
+        <i></i>Live right now
+      </div>
+      <div class="row"></div>
+    </div>
+  </header>
+
+  <section class="sec" id="partners" hidden>
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">Live</span>
+        <span class="kicker">Our partners</span>
+      </div>
+      <div class="body">
+        <h2>See the city <span class="t">live</span></h2>
+        <p class="sub">Our partners stream Mirage on Twitch. Pick a live stream to watch it without leaving the page.
+          <span class="plive" id="partners-live"></span>
+        </p>
+        <div class="sgrid" id="g-partners"></div>
+        <div class="pmore">
+          <a class="btn g" href="/streamers">See every streamer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec statement" id="about">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">01</span>
+        <span class="kicker">About</span>
+      </div>
+      <div class="body">
+        <p class="say">
+          A city where <mark>every choice</mark> matters. Start a <mark>business</mark>, bring your friends on and grow
+          an <mark>empire</mark>. Take the call as <mark>police</mark> or <mark>EMS</mark>, or live on the wrong side
+          of the law. Every story here comes <mark>from the players</mark>, not from scripts.
+        </p>
+        <div class="pillars">
+          <div class="rv">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" />
+              </svg>
+            </div>
+            <h3>Story first</h3>
+            <p>Semi-serious roleplay. A great scene matters more to us than perfect realism, so characters, drama and
+              fun lead the way.</p>
+          </div>
+          <div class="rv">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="1" />
+                <path d="M16 7V4H8v3" />
+              </svg>
+            </div>
+            <h3>Custom jobs</h3>
+            <p>Jobs made by hand, from contracts and smelting to managing a business of your own.</p>
+          </div>
+          <div class="rv">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 17l6-6 4 4 8-8M14 7h7v7" />
+              </svg>
+            </div>
+            <h3>Player-run economy</h3>
+            <p>Players earn, spend and trade money with each other. Whatever you build stays yours.</p>
+          </div>
+          <div class="rv">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 2l10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>Custom Framework</h3>
+            <p>Lovingly made on the Pulsar Framework.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="features">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">02</span>
+        <span class="kicker">Features</span>
+      </div>
+      <div class="body">
+        <h2>Every detail. <span class="t">Made for RP.</span></h2>
+        <p class="sub">Running on Qbox with custom and carefully chosen scripts, tuned so everything feels like one
+          world.</p>
+        <div class="photos">
+          <figure class="cut rv">
+            <img src="img/car.jpg" alt="" loading="lazy">
+            <figcaption>
+              <h3>Cars and mechanics</h3>
+              <p>Custom handling, proper damage and repairs, and a mechanic system that makes tuning worth it.</p>
+            </figcaption>
+          </figure>
+          <figure class="cut rv">
+            <img src="img/alley.jpg" alt="" loading="lazy">
+            <figcaption>
+              <h3>Every street has a story</h3>
+              <p>Crime, gangs and fallout. Each choice you make leaves its mark on the city.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <ul class="index">
+          <li class="rv">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+              </svg>
+            </span>
+            <h3>Police and EMS</h3>
+            <p>Chases, standoffs and patients who refuse to stay in bed. No shift ends without a story.</p>
+          </li>
+          <li class="rv">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 9l1.5-5h15L21 9M3 9h18v11H3zM9 20v-6h6v6" />
+              </svg>
+            </span>
+            <h3>Player-owned businesses</h3>
+            <p>Run your own shops and garages. Take on staff, pick your prices and balance the books.</p>
+          </li>
+          <li class="rv">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 11l9-7 9 7v9H3zM10 20v-5h4v5" />
+              </svg>
+            </span>
+            <h3>Properties</h3>
+            <p>Buy a place of your own, then furnish and decorate it.</p>
+          </li>
+          <li class="rv">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <path d="M9 9h.01M15 15h.01M15 9h.01M9 15h.01M12 12h.01" />
+              </svg>
+            </span>
+            <h3>Casino and nightlife</h3>
+            <p>Tables, slots and clubs for after the work day ends.</p>
+          </li>
+          <li class="rv">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="7" y="2" width="10" height="20" rx="2" />
+                <path d="M11 18h2" />
+              </svg>
+            </span>
+            <h3>Phones and laptops</h3>
+            <p>In-character apps that connect the whole city.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">03</span>
+        <span class="kicker">Gallery</span>
+      </div>
+      <div class="body">
+        <h2>Fresh from the city</h2>
+        <p class="sub">Real moments our players caught on camera.</p>
+      </div>
+    </div>
+    <div class="shots" id="shots" tabindex="0" aria-label="Screenshots">
+      <figure class="cut">
+        <img src="img/hero.jpg" alt="A character resting in tall grass at sunset">
+      </figure>
+      <figure class="cut">
+        <img src="img/car.jpg" alt="A lime green sports car with its hood open on a city street">
+      </figure>
+      <figure class="cut">
+        <img src="img/alley.jpg" alt="A person lying beside a burning barrel in an alley at night" loading="lazy">
+      </figure>
+    </div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="Previous screenshot">&#8592;</button>
+      <button type="button" id="next" aria-label="Next screenshot">&#8594;</button>
+    </div>
+  </section>
+
+  <section class="sec" id="jobs">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">04</span>
+        <span class="kicker">Careers</span>
+      </div>
+      <div class="body">
+        <h2>Find your <span class="t">place</span></h2>
+        <p class="sub">Work an honest job, serve the public or make your own path. Interested in police or EMS? Check
+          #yellowpages in our Discord.</p>
+        <!-- a city directory, grouped like the yellow pages -->
+        <div class="directory" id="jobchips">
+          <div class="rv">
+            <h3>Emergency services</h3>
+            <ul>
+              <li class="hot">Los Santos Police Dept.</li>
+              <li class="hot">Blaine County Sheriffs Office</li>
+              <li class="hot">San Andreas Medical Center</li>
+            </ul>
+          </div>
+          <div class="rv">
+            <h3>Food and nightlife</h3>
+            <ul>
+              <li class="hot">Simmet Sound</li>
+              <li class="hot">Cat Cafe</li>
+              <li class="hot">Galaxy Nightclub</li>
+              <li class="hot">Taco Farmer</li>
+            </ul>
+          </div>
+          <div class="rv">
+            <h3>Mechanics</h3>
+            <ul>
+              <li class="hot">Benny&#39;s Motorworks</li>
+              <li class="hot">Harmony Auto</li>
+              <li class="hot">Red&#39;s Tuner</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec join" id="join">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">05</span>
+        <span class="kicker">Getting started</span>
+      </div>
+      <div class="body">
+        <h2>Into the city in <span class="t">three steps</span></h2>
+        <p class="sub">All you need is a legit PC copy of GTA V. Setup only takes a few minutes.</p>
+        <ol class="steps">
+          <li class="step rv">
+            <span class="n">1</span>
+            <h3>Get FiveM</h3>
+            <p>FiveM is the free GTA V multiplayer client. Download and launch it, and it will find your game.</p>
+            <a class="btn g" href="https://fivem.net">Download FiveM</a>
+          </li>
+          <li class="step rv">
+            <span class="n">2</span>
+            <h3>Hop in our Discord</h3>
+            <p>Go through the rules, pick up your roles and say hi. Announcements, tickets and applications are all
+              there.</p>
+            <a class="btn g discord-link" href="#">Join the Discord</a>
+          </li>
+          <li class="step last rv">
+            <span class="n">3</span>
+            <h3>Connect</h3>
+            <p>Jump right in, or open FiveM, press F8 and paste in the command below.</p>
+            <a class="btn p connect-link" href="fivem://connect/158.69.190.189">Connect to Mirage</a>
+            <div class="code">
+              <code class="cut" id="f8">connect 158.69.190.189</code>
+              <button type="button" id="copy">Copy</button>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rules">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">06</span>
+        <span class="kicker">Rules</span>
+      </div>
+      <div class="body">
+        <h2>The quick version</h2>
+        <p class="sub">Just the essentials. The complete rulebook is pinned in Discord, and we expect you to have read
+          it.</p>
+        <ol class="rlist">
+          <li class="rv">
+            <em>01</em>
+            <b>Treat everyone with respect</b>
+            <span>No harassment, hate speech or discrimination, whether in character or out of it.</span>
+          </li>
+          <li class="rv">
+            <em>02</em>
+            <b>Stay in character</b>
+            <span>Out-of-character chat belongs in OOC channels. No metagaming.</span>
+          </li>
+          <li class="rv">
+            <em>03</em>
+            <b>Value your life</b>
+            <span>Act like your character wants to stay alive. No fearless RP.</span>
+          </li>
+          <li class="rv">
+            <em>04</em>
+            <b>No random violence</b>
+            <span>Every fight needs a reason in roleplay. No RDM or VDM.</span>
+          </li>
+          <li class="rv">
+            <em>05</em>
+            <b>No cheats or exploits</b>
+            <span>Mod menus, abusing bugs or duping will get you banned for good.</span>
+          </li>
+          <li class="rv">
+            <em>06</em>
+            <b>Staff make the final call</b>
+            <span>Take disagreements to a ticket, not into the middle of a scene.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec storeband">
+    <div class="wrap">
+      <div class="panel rv">
+        <img src="img/car.jpg" alt="" loading="lazy">
+        <span class="kicker">Store</span>
+        <h2>Back the server</h2>
+        <p>Each purchase helps keep Mirage going, from hosting costs to new content. You don't need anything from the
+          store to have a great time.</p>
+        <a class="btn p store-link" href="https://store.mirage-roleplay.com">Browse the store</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap split">
+      <div class="rail">
+        <span class="num">07</span>
+        <span class="kicker">FAQ</span>
+      </div>
+      <div class="body">
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details class="rv" id="faq-phase">
+            <summary>What does pre-alpha actually mean?</summary>
+            <p>Mirage is still under construction. Things might break, features may come and go, and progress could be
+              wiped before the full launch. Report bugs with a Discord ticket, since that's how the city improves.</p>
+          </details>
+          <details class="rv">
+            <summary>Does it cost anything to play?</summary>
+            <p>No. All you need is a legit PC copy of GTA V and the free FiveM client. The store is completely
+              optional.</p>
+          </details>
+          <details class="rv">
+            <summary>Is a microphone required?</summary>
+            <p>Yes. Roleplay here is voice-based, so you'll need a working mic.</p>
+          </details>
+          <details class="rv">
+            <summary>How can I apply for police or EMS?</summary>
+            <p>Join our Discord and go to the #yellowpages channel. You'll find the police and EMS applications there.
+            </p>
+          </details>
+          <details class="rv">
+            <summary>I need help or found a bug. What should I do?</summary>
+            <p>Open a ticket in our Discord. Staff are notified right away and will answer in your private ticket
+              channel.</p>
+          </details>
+          <details class="rv">
+            <summary>Am I allowed to stream on Mirage?</summary>
+            <p>Of course. Stream GTA V with Mirage in your Twitch title and you'll appear on our Streamers page
+              automatically.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <a class="logo" href="#top">
+          <img src="img/logo.png" alt="">
+          <b>
+            Mirage <span class="t">Roleplay</span>
+          </b>
+        </a>
+        <div class="fl">
+          <a class="discord-link" href="#">Discord</a>
+          <a class="live" href="/streamers">Streamers</a>
+          <a class="store-link" href="https://store.mirage-roleplay.com">Store</a>
+          <a href="#rules">Rules</a>
+          <a href="#join">Joining</a>
+        </div>
+      </div>
+      <small>Mirage Roleplay is not endorsed by or affiliated with Rockstar Games, Take-Two Interactive or Cfx.re. Grand
+        Theft Auto and GTA V are trademarks owned by Take-Two Interactive.</small>
+    </div>
+  </footer>
+  <script is:inline src="js/script.js"></script>
+</body>
+
+</html>

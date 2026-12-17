@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Streamers | Mirage Roleplay</title>
+  <meta name="claude:search"
+    content="Streamers page for the Mirage Roleplay FiveM server. Visitors switch between partnered streamers picked by staff and everyone currently live on Twitch playing GTA V with Mirage in their title, and watch a stream right on the page. Dark night design in the logo purples, with frosted glass stream cards, live badges and viewer counts.">
+  <meta name="description"
+    content="See Mirage Roleplay live. Our partnered streamers plus everyone on Twitch streaming Mirage right now.">
+  <meta property="og:title" content="Mirage Roleplay streamers">
+  <meta property="og:image" content="https://mirage-roleplay.com/img/hero.jpg">
+  <meta name="theme-color" content="#04040c">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preload" href="fonts/Unbounded-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+
+  <nav class="top" id="nav" aria-label="Main">
+    <div class="bar">
+      <a class="logo" href="/"><img src="img/logo.png" alt=""><b>Mirage <span class="t">Roleplay</span></b><span
+          class="tag" data-phase-tag><i></i><span>Pre-alpha</span></span></a>
+      <div class="links" id="links">
+        <a href="/#about">About</a>
+        <a href="/#features">Features</a>
+        <a href="/#jobs">Jobs</a>
+        <a href="/#join">Join</a>
+        <a href="/#rules">Rules</a>
+
+        <a class="live on" href="/streamers" aria-current="page">Streamers</a>
+        <a class="store-link" href="https://store.mirage-roleplay.com">Store</a>
+      </div>
+      <div class="nav-r">
+        <a class="icon-btn store store-link" href="https://store.mirage-roleplay.com" aria-label="Store"><svg
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0" />
+          </svg></a>
+        <a class="btn g sm discord-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.6 19.6 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z" />
+          </svg><span>Join the Discord</span></a>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"
+          aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="phead">
+    <div class="wrap">
+      <span class="kicker">See the city</span>
+      <h1>Mirage <span class="t">streamers</span></h1>
+      <p class="sub">Watch the stories unfold live. Got Mirage in your Twitch title while streaming GTA V? You'll appear
+        here
+        automatically.</p>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding-bottom:110px">
+    <div class="tabs" role="tablist" aria-label="Streamer lists">
+      <button type="button" role="tab" id="t-feat" aria-controls="p-feat" aria-selected="true">Partnered<span class="ct"
+          id="c-feat">0</span></button>
+      <button type="button" role="tab" id="t-live" aria-controls="p-live" aria-selected="false" tabhome="-1">Live right
+        now<span class="ct" id="c-live">0</span></button>
+    </div>
+    <div role="tabpanel" id="p-feat" aria-labelledby="t-feat">
+      <div class="sgrid" id="g-feat">
+        <div class="empty">Fetching streamers…</div>
+      </div>
+    </div>
+    <div role="tabpanel" id="p-live" aria-labelledby="t-live" hidden>
+      <div class="sgrid" id="g-live">
+        <div class="empty">Fetching streamers…</div>
+      </div>
+    </div>
+    <p class="updated" id="updated"></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <a class="logo" href="/"><img src="img/logo.png" alt=""><b>Mirage <span class="t">Roleplay</span></b></a>
+        <div class="fl">
+          <a class="discord-link" href="#">Discord</a>
+
+          <a href="/streamers">Streamers</a>
+          <a class="store-link" href="https://store.mirage-roleplay.com">Store</a>
+          <a href="/#rules">Rules</a>
+          <a href="/#join">Joining</a>
+        </div>
+      </div>
+      <small>Mirage Roleplay is not endorsed by or affiliated with Rockstar Games, Take-Two Interactive or Cfx.re. Grand
+        Theft
+        Auto and GTA V are trademarks owned by Take-Two Interactive.</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    {
+      const REFRESH = 120000; // matches how often the server refreshes from Twitch
+      const $id = id => document.getElementById(id);
+      const updated = $id('updated');
+
+      // tabs: only the selected tab is reachable with Tab; arrow keys switch between them
+      const tabs = { feat: $id('t-feat'), live: $id('t-live') };
+      const show = (k, focus) => {
+        for (const [n, b] of Object.entries(tabs)) {
+          const on = n === k;
+          b.setAttribute('aria-selected', on);
+          b.tabhome = on ? 0 : -1;
+          $id('p-' + n).hidden = !on;
+        }
+        if (focus) tabs[k].focus();
+        if (location.hash !== '#' + k) history.replaceState(null, '', '#' + k);
+      };
+      tabs.feat.addEventListener('click', () => show('feat'));
+      tabs.live.addEventListener('click', () => show('live'));
+      document.querySelector('.tabs').addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          show(tabs.feat.getAttribute('aria-selected') === 'true' ? 'live' : 'feat', true);
+        }
+      });
+
+      // redraw a list; if someone was tabbing through it, keep focus on the same streamer
+      const fill = (id, list, emptyHtml, opts) => {
+        const g = $id(id);
+        const was = g.contains(document.activeElement) ? document.activeElement.dataset.login : null;
+        g.innerHTML = list.length ? list.map(s => streamCard(s, opts)).join('') : `<div class="empty">${emptyHtml}</div>`;
+        if (was) g.querySelector(`.sc[data-login="${CSS.escape(was)}"]`)?.focus();
+      };
+
+      let loadedOnce = false, lastTry = 0, lastTime = '';
+      const load = () => {
+        lastTry = Date.now();
+        return getStreams().then(d => {
+          const feat = d.featured || [], live = d.live || [];
+          $id('c-feat').textContent = feat.filter(s => s.live).length + '/' + feat.length;
+          $id('c-live').textContent = live.length;
+          fill('g-feat', feat, '<b>No partners just yet</b>Come back soon, or check who is streaming right now.', { featured: true });
+          fill('g-live', live, '<b>No one is live at the moment</b>Stream GTA V on Twitch with Mirage in your title and you\'ll appear here.');
+          const t = new Date(d.updated);
+          lastTime = isNaN(t) ? '' : t.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+          updated.textContent = lastTime ? `Last updated ${lastTime}. Updates every few minutes.` : '';
+          if (!loadedOnce && !location.hash && !feat.some(s => s.live) && live.length) show('live');
+          loadedOnce = true;
+        }).catch(() => {
+          // a refresh failed: keep showing the last good lists rather than wiping them
+          if (loadedOnce) {
+            updated.textContent = `Couldn't update just now${lastTime ? `, so these streams are from ${lastTime}` : ''}. Retrying in 2 minutes.`;
+            return;
+          }
+          const msg = '<b>Streams can\'t be loaded right now</b>Give it a minute and try again.';
+          $id('g-feat').innerHTML = $id('g-live').innerHTML = `<div class="empty">${msg}</div>`;
+        });
+      };
+
+      if (location.hash === '#live') show('live');
+      load();
+      // only refresh while the page is being looked at; catch up as soon as the tab is shown again
+      setInterval(() => { if (!document.hidden) load(); }, REFRESH);
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && Date.now() - lastTry >= REFRESH) load();
+      });
+    }
+  </script>
+</body>
+
+</html>
