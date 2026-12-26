@@ -1,7 +1,7 @@
 /* ====== EDIT THESE ====== */
 window.SITE = {
-  discord: 'https://discord.gg/jgtJetGrrP',   // Discord invite (set to never expire)
-  connect: '158.69.190.189',                  // server address, or a cfx.re/join/xxxxxx code
+  discord: 'https://discord.gg/hqKSvKkCpQ',   // Discord invite (set to never expire)
+  connect: 'N/A',                  // server address, or a cfx.re/join/xxxxxx code
   store: 'https://store.mirage-roleplay.com'
 };
 /* ======================== */
